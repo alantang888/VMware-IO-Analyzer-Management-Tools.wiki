@@ -7,5 +7,5 @@ This wiki (will) cover below topic:
   * Test profile object
   * View result
 * [Python script](https://github.com/alantang888/VMware-IO-Analyzer-Management-Tools/wiki/Python-script)
-  * Requirement
-  * Config
+  * [Requirement](https://github.com/alantang888/VMware-IO-Analyzer-Management-Tools/wiki/Python-script#requirement)
+  * [Config](https://github.com/alantang888/VMware-IO-Analyzer-Management-Tools/wiki/Python-script#config)
