@@ -1,11 +1,11 @@
 Welcome to the VMware-IO-Analyzer-Management-Tools wiki!
 
 This wiki (will) cover below topic:
-* Django web project
+* [Django web project](https://github.com/alantang888/VMware-IO-Analyzer-Management-Tools/wiki/Django-web-project)
   * Init DB and start server
   * Server object
   * Test profile object
   * View result
-* Python script
+* [Python script](https://github.com/alantang888/VMware-IO-Analyzer-Management-Tools/wiki/Python-script)
   * Requirement
   * Config
