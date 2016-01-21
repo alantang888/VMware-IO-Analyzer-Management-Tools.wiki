@@ -12,4 +12,5 @@
 * ioTestResultChecker.py:
 
   Edit **UPLOAD_JSON_RESULT_URL**, same as above.
+
   Edit **SERVER_NAME_IN_DB**, server name for this VMware I/O Analyzer. Need match with Django's server object name. Use for result record link to server object.
