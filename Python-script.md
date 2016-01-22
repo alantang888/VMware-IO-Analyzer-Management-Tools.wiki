@@ -2,7 +2,7 @@
 1. Install ActivePython 2.7 you can download at [here](http://www.activestate.com/activepython/downloads) (Or other Python 2.7 are OK.) on VMware I/O Analyzer
 1. Install **requests** and **futures** Python package
 
-    `/opt/ActivePython/bin/pip install requests futures`
+    `/opt/ActivePython-2.7/bin/pip install requests futures`
 
 # Config
 * ioTestSchedulerSubmit.py:
